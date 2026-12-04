@@ -7,7 +7,7 @@ objective (MCQ) examinations. It supports fixed-question exams, confidence
 weighted scoring, and adaptive exams using a simplified three-parameter Item
 Response Theory (3PL IRT) model.
 
-![Home](images/home.png)
+![Home](images/home.png) 
 
 ## Deployment
 
