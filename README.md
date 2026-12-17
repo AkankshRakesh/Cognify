@@ -19,7 +19,7 @@ The application is deployed at:
 
 - .NET 8 / ASP.NET Core MVC
 - C#
-- Razor Views
+- Razor Views 
 - Entity Framework Core 8
 - SQL Server / LocalDB
 - Cookie authentication
